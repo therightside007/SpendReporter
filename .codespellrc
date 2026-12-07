@@ -1,0 +1,6 @@
+[codespell]
+
+skip = venv,migrations,Input,spend_report_dc/logs,*.csv,*.json,test.py
+count = true
+quiet-level = 3
+ignore-words-list = ""

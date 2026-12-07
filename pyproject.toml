@@ -1,0 +1,6 @@
+[tool.ruff]
+line-length = 100
+exclude = [".env", "venv", "tests", "Input","logs","test.py","tests.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "N", "I"]  # Errors, Flake8, warnings, naming for class and function

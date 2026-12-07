@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Django Shell",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/spend_report_dc/manage.py",
+      "args": ["shell"],
+      "django": true,
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}

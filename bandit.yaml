@@ -1,0 +1,7 @@
+exclude_dirs:
+  - ".env"
+  - "venv"
+  - "tests"
+  - "Input"
+  - "logs"
+  - "test.py"
